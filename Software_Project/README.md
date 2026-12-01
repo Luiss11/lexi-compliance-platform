@@ -17,6 +17,8 @@ Convención: los archivos `*_original.pdf` son las versiones entregadas durante 
 | 4. Desempeño | [Performance_Evaluation.md](05_Project_Closure/Performance_Evaluation.md) |
 | 5. Lecciones y retrospectiva | [Lessons_Learned.md](05_Project_Closure/Lessons_Learned.md) · [Team_Retrospective.md](05_Project_Closure/Team_Retrospective.md) |
 | 6. Transferencia y cierre | [Handover_Document.md](05_Project_Closure/Handover_Document.md) · [Project_Closure_Report.md](05_Project_Closure/Project_Closure_Report.md) |
+| Conclusiones finales | [Final_Conclusions.md](05_Project_Closure/Final_Conclusions.md) |
+| Reflexiones individuales | [Luis](05_Project_Closure/Individual_Reflections/Reflexion_Luis_Simental.md) · [Jonathan](05_Project_Closure/Individual_Reflections/Reflexion_Jonathan_Garcia.md) · [Yubel](05_Project_Closure/Individual_Reflections/Reflexion_Yubel_Regalado.md) · [Yosvanni](05_Project_Closure/Individual_Reflections/Reflexion_Yosvanni_Banuelos.md) |
 | Presentación | [Final_Presentation_Guide.md](Final_Presentation_Guide.md) |
 
 ## Estructura
@@ -56,6 +58,8 @@ Software_Project/
     ├── Handover_Document.md
     ├── Stakeholder_Acceptance.md     + Acta_de_Aceptacion_v1_2026-11-11.pdf
     ├── Project_Closure_Report.md
+    ├── Final_Conclusions.md
+    ├── Individual_Reflections/       (4 reflexiones)
     ├── Individual_Reflection_Guide.md
     └── Manual_de_Usuario.pdf, Ejemplo_Expediente_Auditoria_2026-10-13.pdf
 ```

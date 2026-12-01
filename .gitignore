@@ -29,3 +29,6 @@ pg_data/
 # Producción: secretos del servidor y respaldos locales
 .env.prod
 backups/
+
+# Paquete de entrega generado (PDF + ZIP)
+Entrega_Final/

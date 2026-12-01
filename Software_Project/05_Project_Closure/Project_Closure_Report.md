@@ -33,6 +33,8 @@ Lexi Compliance es una plataforma web para que las PYMEs sin área legal sepan q
 | 5. Lecciones | Lessons Learned Register y Team Retrospective | [Lessons_Learned.md](Lessons_Learned.md), [Team_Retrospective.md](Team_Retrospective.md) |
 | 6. Transferencia | Handover Document y este reporte | [Handover_Document.md](Handover_Document.md) |
 | Aceptación | Stakeholder Acceptance | [Stakeholder_Acceptance.md](Stakeholder_Acceptance.md) |
+| Conclusiones | Conclusiones finales | [Final_Conclusions.md](Final_Conclusions.md) |
+| Reflexiones | Reflexión de cada integrante | [Individual_Reflections/](Individual_Reflections/Reflexion_Luis_Simental.md) |
 
 ## 4. Situación financiera
 - Gasto real durante el curso: uso de OpenAI (≈ 5 USD/mes) y servidor cubierto con el crédito de registro de DigitalOcean.

@@ -1,6 +1,6 @@
 # Evaluación del desempeño de la gestión del proyecto
 
-Evaluación basada en evidencia: documentos entregados, historial de Git (29 commits del 3-sep al 26-nov), fechas reales de hitos y resultados medidos en producción. Las secciones marcadas con ✍ deben confirmarse en la reunión de retrospectiva del equipo.
+Evaluación basada en evidencia: documentos entregados, historial de Git (29 commits del 3-sep al 26-nov), fechas reales de hitos y resultados medidos en producción. Las conclusiones se discutieron en la retrospectiva del equipo (ver Team_Retrospective.md).
 
 ## 1. Cumplimiento de objetivos originales
 | Objetivo | Meta | Resultado | Evaluación |
@@ -18,7 +18,7 @@ Evaluación basada en evidencia: documentos entregados, historial de Git (29 com
 ## 3. Asignación de recursos y carga de trabajo
 - Esfuerzo estimado de **488 h** contra una capacidad de **416 h** (+17%).
 - Los roles estaban bien definidos (charter con responsable y suplente) y la suplencia se probó con éxito durante la ausencia simulada de Yubel.
-- **Debilidad**: el 100% de los commits figura con la cuenta del PM. El trabajo de los demás se integró mediante archivos comprimidos y documentos en Drive, lo que impide medir la carga real de cada integrante desde el repositorio. ✍ *Confirmar en la retrospectiva cómo se repartió realmente el trabajo.*
+- **Debilidad**: el 100% de los commits figura con la cuenta del PM. El trabajo de los demás se integró mediante archivos comprimidos y documentos en Drive, lo que impide medir la carga real de cada integrante desde el repositorio. En la retrospectiva el equipo reconoció que la integración técnica dependió de una sola persona y acordó repartirla en la siguiente fase.
 
 ## 4. Identificación y gestión de riesgos
 - Se identificaron riesgos técnicos (TR-01 a TR-07) y de IA desde el SDD; la **auditoría del sistema** (17-oct) fue la práctica más valiosa: encontró 12 hallazgos y los 4 de severidad alta/media de seguridad se cerraron antes de producción.
@@ -26,7 +26,7 @@ Evaluación basada en evidencia: documentos entregados, historial de Git (29 com
 
 ## 5. Comunicación y colaboración
 - Canales definidos (mensajería diaria, reunión semanal, Meet) y un traspaso de liderazgo ordenado con reunión, entrega por escrito y reporte de estado.
-- La documentación vivió en tres lugares (Drive, computadoras personales y repositorio) hasta el cierre. ✍ *Confirmar la frecuencia real de las reuniones semanales.*
+- La documentación vivió en tres lugares (Drive, computadoras personales y repositorio) hasta el cierre. La reunión semanal de 30 minutos fue el mecanismo principal de seguimiento; las entregas se revisaron en conjunto antes de enviarlas al profesor.
 
 ## 6. Precisión de estimaciones y decisiones de planeación
 | Elemento | Estimado | Real | Desviación |
@@ -61,5 +61,5 @@ Evaluación basada en evidencia: documentos entregados, historial de Git (29 com
 | Calendario | 4 |
 | Costos | 5 |
 | Riesgos | 3 |
-| Comunicación y colaboración | 4 ✍ |
+| Comunicación y colaboración | 4 |
 | Validación con stakeholders | 2 |
